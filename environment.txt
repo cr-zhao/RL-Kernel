@@ -1,0 +1,13 @@
+1ab5eb02f0e7fefac752854c8e1b78c8960635d6
+37a2ca52a3c30b7b98545c6515cc47c648e29408 fe774c0153bb46aca19e9e3dea9bd85df86b698a
+Merge test-museglimmer into F2 for validation
+name, compute_cap, driver_version
+NVIDIA A100-PCIE-40GB, 8.0, 595.91.07
+Cuda compilation tools, release 13.2, V13.2.86
+Build cuda_13.2.r13.2/compiler.37953736_0
+Python 3.12.16
+numpy==2.5.5
+pytest==9.2.0
+torch==2.14.1+cu132
+triton==3.8.0
+e69eb21d6efd815a48499d4d0e4180afda2f443beb441a734d50efc2cf83f975  /workspace/evidence589-merged/modeling_muse_glimmer.py

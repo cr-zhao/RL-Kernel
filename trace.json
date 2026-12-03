@@ -1,0 +1,42 @@
+[
+  {
+    "backend": "cuda",
+    "local": false,
+    "kernels": [
+      "void (anonymous namespace)::f2_backward<false>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, long const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long, long)",
+      "void (anonymous namespace)::f2_forward<false>(__nv_bfloat16 const*, __nv_bfloat16 const*, long const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float*, float*, long, long)",
+      "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+    ]
+  },
+  {
+    "backend": "cuda",
+    "local": true,
+    "kernels": [
+      "(anonymous namespace)::f2_check_positions(long const*, long, long, int*)",
+      "Memcpy DtoH (Device -> Pinned)",
+      "void (anonymous namespace)::f2_backward<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16 const*, float const*, float const*, long const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, long, long)",
+      "void (anonymous namespace)::f2_forward<true>(__nv_bfloat16 const*, __nv_bfloat16 const*, long const*, __nv_bfloat16 const*, __nv_bfloat16 const*, __nv_bfloat16*, __nv_bfloat16*, float*, float*, long, long)",
+      "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+    ]
+  },
+  {
+    "backend": "triton",
+    "local": false,
+    "kernels": [
+      "_backward_kernel",
+      "_kernel",
+      "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+    ]
+  },
+  {
+    "backend": "triton",
+    "local": true,
+    "kernels": [
+      "Memcpy DtoH (Device -> Pinned)",
+      "_backward_kernel",
+      "_check_positions_kernel",
+      "_kernel",
+      "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>, false>(int, at::native::FillFunctor<c10::BFloat16>, std::array<char*, 1ul>)"
+    ]
+  }
+]
